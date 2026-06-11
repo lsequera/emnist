@@ -1,0 +1,23 @@
+artifact_path: /home/ling/emnist/mlruns/2/models/m-6c465c0b27624e67b78d865608b0984c/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.11.15
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.12.0+cu130
+mlflow_version: 3.13.0
+model_id: m-6c465c0b27624e67b78d865608b0984c
+model_size_bytes: 22786415
+model_uuid: m-6c465c0b27624e67b78d865608b0984c
+prompts: null
+run_id: b9e9b629806c47f196433d249ca217aa
+utc_time_created: '2026-06-11 02:56:00.223785'
