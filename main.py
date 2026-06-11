@@ -1,6 +1,4 @@
-def main():
-    print("Hello from emnist!")
-
+from train import main
 
 if __name__ == "__main__":
     main()
